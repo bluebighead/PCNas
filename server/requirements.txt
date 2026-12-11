@@ -1,0 +1,15 @@
+# PC-NAS 服务端依赖
+fastapi>=0.110
+starlette>=0.36
+uvicorn>=0.29
+psutil>=5.9
+# 解析 multipart 上传（阶段 2）
+python-multipart>=0.0.9
+# 图片缩略图（阶段 3）
+Pillow>=10.0
+# mDNS 自动发现（阶段 5）
+zeroconf>=0.130
+# 二维码生成（阶段 5）
+segno>=1.6
+# 系统托盘（阶段 5）
+pystray>=0.19

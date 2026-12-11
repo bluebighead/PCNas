@@ -1,0 +1,36 @@
+# 统一忽略构建产物、本地配置与敏感文件
+
+# ---------- 通用 ----------
+*.log
+Thumbs.db
+.DS_Store
+
+# ---------- Flutter / Dart（app 目录另有官方忽略文件） ----------
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/**/*.iml
+app/.idea/
+
+# ---------- Python / 服务端 ----------
+**/__pycache__/
+*.py[cod]
+server/.thumb_cache/
+server/build/
+server/dist/
+server/tray.log
+
+# 含 PIN 与 Token 签名密钥，禁止提交（首次运行自动生成）
+server/config.json
+server/dist/config.json
+
+# ---------- 编辑器 ----------
+.vscode/*
+!.vscode/settings.json
